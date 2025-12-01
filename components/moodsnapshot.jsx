@@ -60,7 +60,7 @@ const MoodSnapshot = () => {
       }
 
       // Call backend with username
-      const res = await axios.post('http://192.168.29.215:5010/affirmations', { username });
+      const res = await axios.post('https://studentsphere-mobile-app-backend.onrender.com/affirmations', { username });
 
       // Backend expected shape: { journals: [...] } - handle safely
       const entries = res?.data?.journals ?? [];

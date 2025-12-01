@@ -1,6 +1,6 @@
 import { StyleSheet } from 'react-native';
 import { SplashScreen, Slot } from 'expo-router';
-import "C:/Users/moham/Desktop/react-native crash course/my-app/global.css";
+import "../global.css";
 import { useFonts } from 'expo-font';
 import { useEffect } from 'react';
 import { GlobalAlertProvider } from '../components/globalAlert';

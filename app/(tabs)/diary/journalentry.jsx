@@ -78,8 +78,9 @@ export default function JournalEntry() {
       const date = new Date().toISOString().split('T')[0];
       try {
         const resp = await fetch(
-          `http://192.168.29.215:5010/get-journal?username=${cleanUsername}&date=${date}`
+          `https://studentsphere-mobile-app-backend.onrender.com/get-journal?username=${cleanUsername}&date=${date}`
         );
+        
         const data = await resp.json();
         if (resp.ok) setEntry(data.text || "");
       } catch (error) {
@@ -104,7 +105,7 @@ export default function JournalEntry() {
   
       setLoading(true);
   
-      const response = await fetch("http://192.168.29.215:5010/save-journal", {
+      const response = await fetch("https://studentsphere-mobile-app-backend.onrender.com/save-journal", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ username: cleanUsername, entry }),
